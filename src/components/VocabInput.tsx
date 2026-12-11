@@ -72,6 +72,29 @@ const PRE_FILLED_LISTS = [
       'Superficial',
     ],
   },
+  {
+    label: 'Vocab List 4 (18 Words)',
+    words: [
+      'Affinity',
+      'Clairvoyant',
+      'Emulate',
+      'Expedite',
+      'Impetuous',
+      'Innocuous',
+      'Mundane',
+      'Penitent',
+      'Propensity',
+      'Regressive',
+      'Resilient',
+      'Sedentary',
+      'Succinct',
+      'Terse',
+      'Ubiquitous',
+      'Vindictive',
+      'Wanton',
+      'Zenith',
+    ],
+  },
 ] as const;
 
 export function VocabInput({ onGenerate, onLoadingChange, onOpenApiKeyModal }: VocabInputProps) {
